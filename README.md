@@ -1,18 +1,37 @@
 ### Selected Game-Design Portfolio Projects
 
-This portfolio collects original programming and game-design samples. The files listed here are present in this repository; additional examples remain in the linked source repositories.
+This portfolio collects original programming and game-design samples.
 
-## Python Projects
+## Projects
+
+### Snake
+- **File:** [`projects/snake/zylla_snake.py`](projects/snake/zylla_snake.py)
+- **Skills:** linked-list state management, movement, food collection, collision detection, keyboard input, rendering.
+- **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/prog%201353/projects/zylla_snake.py)
 
 ### Wordle
-- **Files:** [`projects/wordle/wordle.py`](projects/wordle/wordle.py), [`projects/wordle/README.md`](projects/wordle/README.md)
-- **Skills:** randomized game setup, dictionary-based input validation, scoring feedback, and a turn-based game loop.
+- **File:** [`projects/wordle/wordle.py`](projects/wordle/wordle.py)
+- **Skills:** user input, randomized answers, string analysis, scoring, game-state loops, validation.
 - **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_wordle.py)
 
-## More examples in the source repositories
+### Bouncing Circles
+- **File:** [`projects/animation/bouncing_circles.py`](projects/animation/bouncing_circles.py)
+- **Skills:** object-oriented animation, physics-style velocity, edge bouncing, overlap detection.
+- **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/bouncing_circle2.py)
 
-- [Snake game prototype](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/prog%201353/projects/zylla_snake.py) — linked-list state, movement, collision checks, and rendering.
-- [Particle effects project](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project6_particles.py) — inheritance, particle types, emitters, and animation.
-- [Congaline interactive animation](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project4_congaline.py) — object-oriented dancer behavior and mouse-directed movement.
+### Particle Effects
+- **File:** [`projects/particle-effects/particle_effects.py`](projects/particle-effects/particle_effects.py)
+- **Skills:** inheritance, particle emitters, fireworks, sparks, fire, marble collisions, animation containers.
+- **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project6_particles.py)
 
-These linked examples have not been copied into this portfolio yet.
+### Conga Line
+- **File:** [`projects/conga-line/zylla_project4_congaline.py`](projects/conga-line/zylla_project4_congaline.py)
+- **Skills:** mouse-directed interaction, following behavior, object movement, and dynamic animation.
+- **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project4_congaline.py)
+
+## Java Examples
+
+Additional object-oriented and simulation examples are available in the source repositories:
+- [UPC barcode processing](https://github.com/jasonzylla0/comp-2381-materials-a26/tree/main/hw1/src/hw1)
+- [POJO assignment](https://github.com/jasonzylla0/comp-2381-materials-a26/tree/main/class2_2)
+- [Fantasy RPG inheritance exercise](https://github.com/jasonzylla0/comp-2381-materials-a26/tree/main/week3/src/week3)
