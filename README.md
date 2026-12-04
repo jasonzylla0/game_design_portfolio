@@ -1,21 +1,18 @@
 ### Selected Game-Design Portfolio Projects
 
-This portfolio highlights projects demonstrating game logic, animation, object-oriented design, collision behavior, and interactive mechanics.
+This portfolio collects original programming and game-design samples. The files listed here are present in this repository; additional examples remain in the linked source repositories.
 
 ## Python Projects
 
-### Snake
-- **File:** `projects/snake/zylla_snake.py`
-- **Skills:** linked-list state management, movement, food collection, collision detection, keyboard input, rendering.
-
 ### Wordle
-- **File:** `projects/wordle/wordle.py`
-- **Skills:** user input, randomized answers, string analysis, scoring, game-state loops, validation.
+- **Files:** [`projects/wordle/wordle.py`](projects/wordle/wordle.py), [`projects/wordle/README.md`](projects/wordle/README.md)
+- **Skills:** randomized game setup, dictionary-based input validation, scoring feedback, and a turn-based game loop.
+- **Source:** [assortedProjects_School_Etc](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_wordle.py)
 
-### Bouncing Circles
-- **File:** `projects/animation/bouncing_circles.py`
-- **Skills:** object-oriented animation, physics-style velocity, edge bouncing, overlap detection.
+## More examples in the source repositories
 
-### Particle Effects
-- **File:** `projects/particle-effects/particle_effects.py`
-- **Skills:** inheritance, particle emitters, fireworks, sparks, fire, marble collisions, animation containers.
+- [Snake game prototype](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/prog%201353/projects/zylla_snake.py) — linked-list state, movement, collision checks, and rendering.
+- [Particle effects project](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project6_particles.py) — inheritance, particle types, emitters, and animation.
+- [Congaline interactive animation](https://github.com/jasonzylla0/assortedProjects_School_Etc/blob/main/progr%2002/zylla_project4_congaline.py) — object-oriented dancer behavior and mouse-directed movement.
+
+These linked examples have not been copied into this portfolio yet.
